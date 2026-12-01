@@ -16,6 +16,11 @@
     display: grid;
 }
 
+.flexEnd {
+  display: flex;
+  justify-content: end;
+}
+
 .object--hidden {
     width: 0;
     height: 0;
