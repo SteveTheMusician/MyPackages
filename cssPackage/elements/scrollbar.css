@@ -1,7 +1,17 @@
-::-webkit-scrollbar {
+*::-webkit-scrollbar {
     display: none;
 }
 
-.element::-webkit-scrollbar {
-    width: 0 !important
+.scrollbarVisible::-webkit-scrollbar {
+    display: block;
+    width: 10px;
+}
+
+.scrollbarVisible::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollbarVisible::-webkit-scrollbar-thumb {
+    background: #aaa;
+    border-radius: 6px;
 }
